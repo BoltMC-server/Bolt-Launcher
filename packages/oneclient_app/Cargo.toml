@@ -1,6 +1,6 @@
 [package]
 name = "oneclient_app"
-description = "OneClient Freya App"
+description = "Bolt Client Minecraft Launcher"
 version = { workspace = true }
 license = { workspace = true }
 edition = { workspace = true }
@@ -100,13 +100,13 @@ windows = { version = "=0.62.2", features = [
 winresource = "=0.1.31"
 
 [package.metadata.packager]
-product-name = "OneClient"
-identifier = "org.polyfrost.OneClient"
+product-name = "Bolt Client"
+identifier = "com.boltmc.BoltClient"
 category = "Game"
-publisher = "Polyfrost Inc."
-copyright = "© 2026 Polyfrost Inc."
-homepage = "https://polyfrost.org/projects/oneclient"
-long-description = "Next-generation open source Minecraft launcher"
+publisher = "BoltMC-server"
+copyright = "© 2023–2027 Polyfrost and Contributors; Bolt Client contributors"
+homepage = "https://github.com/BoltMC-server/Bolt-Launcher"
+long-description = "Bolt Client — an open-source Minecraft launcher maintained by BoltMC-server."
 formats = ["nsis", "app", "dmg", "deb", "appimage"]
 binaries = [{ path = "oneclient_app", main = true }]
 icons = [
