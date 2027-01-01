@@ -15,6 +15,8 @@ Bolt Client is a Minecraft launcher and mod-management client with packaged and 
 
 Bolt Client release builds will be published on the [GitHub Releases page](https://github.com/BoltMC-server/Bolt-Launcher/releases) when a Bolt Client build is available. Until then, use the source-build instructions below.
 
+Automatic in-app updates are temporarily disabled until Bolt Client has its own release-signing key and build pipeline. Use the Releases page to check for new builds.
+
 This project is derived from Polyfrost's OneClient / OneLauncher. See [ATTRIBUTION.md](./ATTRIBUTION.md) for original authorship and third-party notices, and [LICENSE](./LICENSE) for the GPL-3.0-only terms.
 
 ## Contributing
