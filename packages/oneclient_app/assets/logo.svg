@@ -1,6 +1,11 @@
 <svg width="280" height="64" viewBox="0 0 280 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs><linearGradient id="bolt" x1="8" y1="5" x2="53" y2="58" gradientUnits="userSpaceOnUse"><stop stop-color="#A98BFF"/><stop offset="1" stop-color="#6737D4"/></linearGradient></defs>
-  <path d="M40.8 5L13 41.8C11.7 43.5 12.9 46 15.1 46H30L25.2 73.1C24.8 75.5 27.8 76.8 29.3 74.1L59.8 33.9C61.1 32.2 59.9 29.7 57.7 29.7H41.9L46.9 6.6C47.4 4.2 42.4 3 40.8 5Z" transform="translate(0 -6) scale(.86 1)" fill="url(#bolt)"/>
-  <text x="62" y="43" fill="currentColor" font-family="Poppins, sans-serif" font-size="29" font-weight="700" letter-spacing="1.1">BOLT</text>
-  <text x="145" y="43" fill="currentColor" font-family="Poppins, sans-serif" font-size="29" font-weight="400" letter-spacing=".2">CLIENT</text>
+  <defs>
+    <linearGradient id="bolt" x1="10" y1="4" x2="54" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A98BFF"/>
+      <stop offset="1" stop-color="#6737D4"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 4L11 36H28L22 60L54 24H37L43 4H40Z" fill="url(#bolt)"/>
+  <text x="70" y="42" fill="currentColor" font-family="Poppins, sans-serif" font-size="29" font-weight="700" letter-spacing="1">BOLT</text>
+  <text x="151" y="42" fill="currentColor" font-family="Poppins, sans-serif" font-size="29" font-weight="400" letter-spacing=".2">CLIENT</text>
 </svg>
