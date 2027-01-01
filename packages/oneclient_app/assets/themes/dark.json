@@ -1,21 +1,21 @@
 {
-  "name": "Polyfrost Dark",
+  "name": "Bolt Dark",
   "colors": {
     "light": false,
-    "page": "#11171C",
-    "page_elevated": "#141B21",
-    "card": "#171F24",
-    "component": "#1A2229",
-    "border": "#D5DBFF1A",
-    "text": "#D5DBFF",
-    "text_secondary": "#959CBA",
-    "accent": "#405DFF",
+    "page": "#11101C",
+    "page_elevated": "#171427",
+    "card": "#1D1933",
+    "component": "#25203D",
+    "border": "#B9A6FF26",
+    "text": "#F5F1FF",
+    "text_secondary": "#B8B0CF",
+    "accent": "#8557F5",
     "danger": "#FB7971",
-    "success": "#19B66F",
-    "warning": "#DC9100",
-    "info": "#00AAEC",
-    "border_control": "#D5DBFF6B",
+    "success": "#39C98A",
+    "warning": "#E8AD43",
+    "info": "#6CA7FF",
+    "border_control": "#B9A6FF78",
     "on_accent": "#FFFFFF",
-    "focus_ring": "#405DFF"
+    "focus_ring": "#A587FF"
   }
 }
