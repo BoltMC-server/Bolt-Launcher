@@ -3,8 +3,8 @@
   <id>com.boltmc.BoltClient</id>
   <name>Bolt Client</name>
   <summary>Open-source Minecraft launcher and mod manager</summary>
-  <developer id="org.polyfrost">
-    <name>Polyfrost Inc.</name>
+  <developer id="com.boltmc">
+    <name>BoltMC-server</name>
   </developer>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-only</project_license>
