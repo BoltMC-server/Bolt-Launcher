@@ -1,13 +1,15 @@
 <div align="center">
 
-<img src=".github/media/RepoBanner.png" alt="Repository Banner" />
+<img src="packages/oneclient_app/assets/logo.svg" alt="Bolt Client" width="300" />
 
-# OneClient  |  OneLauncher
-The monorepo containing the code for OneLauncher, OneClient, and their core backend.
+# Bolt Client
+An independent community rebrand of the open-source OneClient Minecraft launcher, maintained by BoltMC-server.
 
-OneClient is a Minecraft client featuring fully 100% open-source components, offering many packaged and pre-configured mods in one click.
+Bolt Client is a Minecraft launcher and mod-management client with packaged and pre-configured mod support.
 
 </div>
+
+> **Project origin:** Bolt Client is a community rebrand and derivative of Polyfrost's OneClient / OneLauncher. Original authorship, third-party notices, and the GPL-3.0 license are retained. Bolt Client is not an official Polyfrost product.
 
 ## Installing
 
@@ -36,7 +38,7 @@ cd Downloads
 ```
 2. You can then install the package: (change filename with the one you downloaded)
 ```
-flatpak install ./OneClient_2.11.0_linux_x86_64.flatpak 
+flatpak install ./Bolt_Client_<version>_linux_x86_64.flatpak 
 ```
 </details>
 <details>
@@ -99,7 +101,7 @@ The workspace shares a single version, defined in the root [`Cargo.toml`](./Carg
 
 Versions and release notes come from [Knope](https://knope.tech) change files in [`.changeset/`](./.changeset).
 Add one per user-facing change with `knope document-change` (installed via `cargo install knope`). The
-`OneClient Release Build` workflow consumes them, bumps the version, writes [`CHANGELOG.md`](./CHANGELOG.md),
+`Bolt Client Release Build` workflow consumes them, bumps the version, writes [`CHANGELOG.md`](./CHANGELOG.md),
 and uses the new entry as the GitHub release body, which is what the launcher's changelog page shows.
 
 
