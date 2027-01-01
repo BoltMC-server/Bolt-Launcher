@@ -3,28 +3,13 @@ use oneclient_java::{HostArch, HostOs, HostTarget};
 
 pub const UPDATER_PUBKEY: &str = "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDFGODk3MkMyMjg0MjFDMDUKUldRRkhFSW93bktKSHpkWjNEMXNzaDVINVpCTU8xSnhuK2RnV0dTZ2FkcFJWbG1zUkhGYTNjaUkK";
 pub const UPDATER_ENDPOINT: &str =
-    "https://github.com/Polyfrost/OneLauncher/releases/latest/download/latest.json";
+    "https://github.com/BoltMC-server/Bolt-Launcher/releases/latest/download/latest.json";
 pub const RELEASES_URL: &str = "https://github.com/BoltMC-server/Bolt-Launcher/releases/latest";
 
 pub fn can_self_update() -> bool {
-    if cfg!(debug_assertions) {
-        return false;
-    }
-
-    if std::env::var_os("ONECLIENT_DISABLE_AUTOUPDATE")
-        .is_some_and(|val| val.eq_ignore_ascii_case("1"))
-    {
-        return false;
-    }
-
-    #[cfg(target_os = "linux")]
-    {
-        std::env::var_os("APPIMAGE").is_some()
-    }
-    #[cfg(not(target_os = "linux"))]
-    {
-        true
-    }
+    // Bolt Client must not install upstream OneClient builds. Self-updates stay
+    // disabled until this fork has its own release-signing key and pipeline.
+    false
 }
 
 pub fn check_for_update() -> anyhow::Result<Option<Update>> {
